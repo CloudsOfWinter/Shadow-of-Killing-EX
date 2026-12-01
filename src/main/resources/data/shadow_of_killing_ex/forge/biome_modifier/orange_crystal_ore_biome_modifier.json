@@ -1,0 +1,5 @@
+{
+  "type": "shadow_of_killing_ex:exclude_nether_end_ore",
+  "features": "shadow_of_killing_ex:ore_orange_crystal",
+  "step": "underground_ores"
+}

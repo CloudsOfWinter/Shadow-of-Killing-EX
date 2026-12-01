@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "shadow_of_killing_ex:item/dark_iron_ingot"
+  }
+}

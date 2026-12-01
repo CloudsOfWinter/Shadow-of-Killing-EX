@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "shadow_of_killing_ex:item/orange_crystal_chestplate"
+  }
+}
